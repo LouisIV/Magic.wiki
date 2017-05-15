@@ -1,2 +1,3 @@
 ### TLDR
-Modules are the basic building blocks of Magic
+**
+Modules are the basic building blocks of Magic.
